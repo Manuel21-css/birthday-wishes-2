@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Day Awaits...</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!-- Animated Background Elements -->
+    <div id="balloons"></div>
+    <div id="sparkles"></div>
+
+    <div class="container">
+        <h1>A Special Day Awaits...</h1>
+        <p>In the quiet magic of time, one date shines brighter than all the rest — the day the world became infinitely more beautiful because you were born.</p>
+        <p>Can you whisper that magical date?</p>
+
+        <form id="dobForm">
+            <input type="date" id="dob" required placeholder="Your Birthday">
+            <br><br>
+            <button type="submit">Reveal My Celebration</button>
+        </form>
+
+        <div id="errorMessage" class="error">
+            That's not quite right... <br>
+            <strong>Please enter your true birthday — December 9, 2003</strong> to unlock something truly special
+        </div>
+    </div>
+
+    <!-- Background Music (soft magical chime) -->
+    <audio autoplay loop volume="0.3">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-magical-sparkle-chime-581.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
